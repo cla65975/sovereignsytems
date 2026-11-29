@@ -175,7 +175,7 @@
     .section-sub { font-size: 16px; color: var(--muted); font-weight: 300; max-width: 520px; line-height: 1.7; }
 
     /* LANES */
-    .lanes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 3rem; }
+    .lanes-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 3rem; }
     .lane-card {
       border: 1px solid var(--border-subtle);
       border-radius: 8px; padding: 2.5rem;
@@ -240,7 +240,7 @@
 
     /* PRICING */
     .pricing-section { background: var(--dark-2); }
-    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 3rem; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); max-width: 760px; gap: 20px; margin-top: 3rem; }
     .price-card {
       border: 1px solid var(--border-subtle);
       border-radius: 8px; padding: 2rem;
@@ -292,7 +292,7 @@
       font-size: 22px; font-weight: 400; margin-bottom: 10px;
     }
     .audit-box p { font-size: 14px; color: var(--muted); margin-bottom: 2rem; line-height: 1.7; font-weight: 300; }
-    .audit-choose { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .audit-choose { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .audit-btn {
       border: 1px solid rgba(201,168,76,0.25);
       border-radius: 6px; padding: 1.5rem 1.25rem;
@@ -381,9 +381,9 @@
 
 <!-- HERO -->
 <section class="hero">
-  <span class="hero-eyebrow">Clubs · Business · Government</span>
+  <span class="hero-eyebrow">Youth Sports Clubs · Small Business</span>
   <h1>Systems that work<br><em>while you don't</em></h1>
-  <p class="hero-sub">We build the workflows, tools, and automations that free your team from the tasks eating their time — whether you run a youth sports club, a business, or a city department.</p>
+  <p class="hero-sub">We build the workflows, tools, and automations that free your team from the tasks eating their time — whether you run a youth sports club or a small business.</p>
   <div class="hero-cta">
     <a href="#audit" class="btn-gold">Get your free audit</a>
     <a href="#lanes" class="btn-outline">See what we build</a>
@@ -414,7 +414,7 @@
 <section id="lanes">
   <div class="section-inner">
     <span class="section-tag">Who we serve</span>
-    <h2 class="section-h2">Built for three worlds</h2>
+    <h2 class="section-h2">Built for two worlds</h2>
     <p class="section-sub">Same expertise. Different client. We solve operational problems and find opportunity — the world you're in just changes who we build for.</p>
     <div class="lanes-grid">
       <div class="lane-card featured">
@@ -440,18 +440,6 @@
           <li>Social media & content pipelines</li>
         </ul>
         <a href="#audit" class="lane-link">Get your free audit</a>
-      </div>
-      <div class="lane-card">
-        <div class="lane-num">03</div>
-        <h3>Cities & Government</h3>
-        <p>We research grants, build department tools, and automate the administrative work your team didn't sign up for. More time serving residents. Less time on paperwork.</p>
-        <ul>
-          <li>Grant research & application support</li>
-          <li>Department automation tools</li>
-          <li>Client portals & document delivery</li>
-          <li>Municipal workflow design</li>
-        </ul>
-        <a href="#audit" class="lane-link">See how it works</a>
       </div>
     </div>
   </div>
@@ -534,24 +522,24 @@
 <section class="pricing-section">
   <div class="section-inner">
     <span class="section-tag">Packages</span>
-    <h2 class="section-h2">Invest in your time, not more hours</h2>
-    <p class="section-sub">Every package pays for itself through time saved, tasks eliminated, and opportunities captured.</p>
+    <h2 class="section-h2">Start small. See results fast.</h2>
+    <p class="section-sub">Start with the one system that brings money in or saves the most time. Add more once it pays for itself.</p>
     <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-tier">Starter</div>
+      <div class="price-card featured-price">
+        <div class="price-badge">Best place to start</div>
+        <div class="price-tier">Quick Win</div>
         <div class="price-amount" style="font-size:28px;">1 system</div>
         <div class="price-monthly">Custom quote after your free audit</div>
         <p style="font-size:13px; color:var(--muted); margin-bottom:1.25rem; font-weight:300; line-height:1.6;">One system that solves your biggest pain point. Proof of value before you expand.</p>
         <div class="price-divider"></div>
         <ul>
           <li>One core system (you choose)</li>
-          <li>Custom setup in 1 week</li>
+          <li>Live in 7 days</li>
           <li>Monthly monitoring + 1 tweak</li>
           <li>Email support</li>
         </ul>
       </div>
-      <div class="price-card featured-price">
-        <div class="price-badge">Recommended</div>
+      <div class="price-card">
         <div class="price-tier">Growth</div>
         <div class="price-amount" style="font-size:28px;">3 systems</div>
         <div class="price-monthly">Custom quote after your free audit</div>
@@ -563,20 +551,6 @@
           <li>Weekly performance checks</li>
           <li>Unlimited tweaks + adjustments</li>
           <li>Priority support</li>
-        </ul>
-      </div>
-      <div class="price-card">
-        <div class="price-tier">Full Orchestration</div>
-        <div class="price-amount" style="font-size:28px;">Every system</div>
-        <div class="price-monthly">Custom quote after your free audit</div>
-        <p style="font-size:13px; color:var(--muted); margin-bottom:1.25rem; font-weight:300; line-height:1.6;">Complete operational overhaul. For organizations ready to stop grinding and start scaling.</p>
-        <div class="price-divider"></div>
-        <ul>
-          <li>All 6 system types</li>
-          <li>Custom workflows for your operation</li>
-          <li>Full management + optimization</li>
-          <li>Monthly strategy call</li>
-          <li>Reporting dashboard</li>
         </ul>
       </div>
     </div>
@@ -603,11 +577,6 @@
           <span class="audit-icon">🏢</span>
           <span class="audit-title">I'm a business owner</span>
           <span class="audit-sub">Operations, leads, customer workflows, automation</span>
-        </a>
-        <a href="https://tally.so/r/OD8AKR" target="_blank" class="audit-btn">
-          <span class="audit-icon">🏛️</span>
-          <span class="audit-title">I'm a city or municipality</span>
-          <span class="audit-sub">Grants, admin tools, department workflows</span>
         </a>
       </div>
     </div>
