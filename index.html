@@ -236,6 +236,61 @@
     .founder p { font-size: 16px; color: var(--muted); font-weight: 300; line-height: 1.8; margin-bottom: 1rem; }
     .creds { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.5rem; }
     .creds span { border: 1px solid var(--border); color: var(--gold-light); font-size: 13px; padding: 7px 14px; border-radius: 99px; }
+    /* ===== PARTIES ===== */
+    .party-section { background: var(--dark-2); position: relative; overflow: hidden; }
+    .party-section .section-inner { position: relative; z-index: 1; }
+    .party-tag { color: #F2A65A !important; }
+    .party-h2 em { color: var(--gold); font-style: italic; }
+    .party-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; margin-top: 3rem; }
+    .party-screen {
+      position: relative; aspect-ratio: 16 / 10; border-radius: 18px; overflow: hidden;
+      background: radial-gradient(120% 90% at 50% 110%, #2a2116 0%, #151515 55%, #0d0d0d 100%);
+      border: 1px solid var(--border); box-shadow: 0 30px 80px rgba(0,0,0,0.45), 0 0 0 6px var(--dark-3);
+    }
+    .party-screen .screen-label { position: absolute; top: 14px; left: 16px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); z-index: 3; }
+    .party-screen .screen-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #E8735A; margin-right: 6px; animation: blink 1.6s infinite; }
+    @keyframes blink { 50% { opacity: 0.25; } }
+    .party-title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 2; text-align: center; }
+    .party-title .small { font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-light); opacity: 0; animation: popIn 0.6s 0.4s ease forwards; }
+    .party-title .big { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(34px, 5vw, 58px); color: var(--white); line-height: 1.05; margin-top: 8px; }
+    .party-title .big span { display: inline-block; opacity: 0; animation: bounceIn 0.7s cubic-bezier(.34,1.56,.64,1) forwards; }
+    .party-title .age { font-family: 'Playfair Display', serif; font-size: clamp(54px, 8vw, 96px); color: var(--gold); line-height: 1; opacity: 0; animation: spinIn 0.9s 1.5s cubic-bezier(.34,1.56,.64,1) forwards; text-shadow: 0 0 40px rgba(201,168,76,0.35); }
+    @keyframes popIn { to { opacity: 1; } }
+    @keyframes bounceIn { 0% { opacity: 0; transform: translateY(30px) scale(0.6); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes spinIn { 0% { opacity: 0; transform: rotate(-25deg) scale(0.3); } 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    .balloon { position: absolute; bottom: -90px; width: 46px; height: 58px; border-radius: 50% 50% 48% 48%; z-index: 1; animation: floatUp linear infinite; }
+    .balloon::after { content: ''; position: absolute; left: 50%; top: 100%; width: 1px; height: 46px; background: rgba(255,255,255,0.25); }
+    .balloon::before { content: ''; position: absolute; left: 50%; bottom: -5px; transform: translateX(-50%); border: 5px solid transparent; border-top-color: inherit; }
+    .b1 { left: 8%;  background: var(--gold); border-color: var(--gold); animation-duration: 9s; }
+    .b2 { left: 22%; background: #E8735A; border-color: #E8735A; animation-duration: 11s; animation-delay: 2s; width: 38px; height: 48px; }
+    .b3 { left: 76%; background: #5FB3A8; border-color: #5FB3A8; animation-duration: 10s; animation-delay: 1s; }
+    .b4 { left: 88%; background: var(--gold-light); border-color: var(--gold-light); animation-duration: 12s; animation-delay: 4s; width: 34px; height: 44px; }
+    .b5 { left: 62%; background: #F2A65A; border-color: #F2A65A; animation-duration: 13s; animation-delay: 6s; width: 30px; height: 40px; }
+    @keyframes floatUp { 0% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-260px) rotate(4deg); } 100% { transform: translateY(-560px) rotate(-3deg); } }
+    .confetti { position: absolute; top: -12px; width: 8px; height: 12px; border-radius: 2px; z-index: 1; animation: fall linear infinite; opacity: 0.9; }
+    @keyframes fall { 0% { transform: translateY(0) rotate(0); } 100% { transform: translateY(420px) rotate(540deg); } }
+    .party-list { display: grid; gap: 14px; }
+    .party-card { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: start; background: var(--dark-3); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 18px 20px; transition: transform 0.2s, border-color 0.2s; }
+    .party-card:hover { transform: translateY(-3px) rotate(-0.4deg); border-color: rgba(242,166,90,0.45); }
+    .party-icon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 24px; background: rgba(201,168,76,0.1); }
+    .party-card:nth-child(2) .party-icon { background: rgba(232,115,90,0.12); }
+    .party-card:nth-child(3) .party-icon { background: rgba(95,179,168,0.12); }
+    .party-card:nth-child(4) .party-icon { background: rgba(242,166,90,0.12); }
+    .party-price { display: flex; align-items: baseline; gap: 10px; margin: 0 0 1.25rem; }
+    .party-price .amt { font-family: 'Playfair Display', serif; font-size: 40px; color: var(--gold); line-height: 1; }
+    .party-price .per { font-size: 14px; color: var(--muted); }
+    .party-card h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 20px; margin-bottom: 4px; }
+    .party-card p { font-size: 14px; color: var(--muted); font-weight: 300; line-height: 1.6; }
+    .party-steps { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.5rem 0 1.75rem; }
+    .party-step { font-size: 13px; color: var(--light); border: 1px dashed rgba(201,168,76,0.4); border-radius: 999px; padding: 7px 14px; }
+    .party-step b { color: var(--gold); font-weight: 500; margin-right: 4px; }
+    .party-note { font-size: 12px; color: var(--muted); margin-top: 1rem; }
+    @media (max-width: 900px) { .party-grid { grid-template-columns: 1fr; gap: 32px; } }
+    @media (prefers-reduced-motion: reduce) {
+      .balloon, .confetti, .screen-dot { animation: none !important; }
+      .party-title .small, .party-title .big span, .party-title .age { animation: none !important; opacity: 1 !important; }
+    }
+
     @media (max-width: 900px) { .founder-grid { grid-template-columns: 1fr; gap: 24px; } }
 
     /* PRICING */
@@ -374,6 +429,7 @@
 <nav>
   <div class="nav-logo">Sovereign.</div>
   <div class="nav-right">
+    <a href="#parties" class="btn-nav-ghost">Birthday Animations</a>
     <a href="/clubs" class="btn-nav-ghost">For Sports Clubs</a>
     <a href="#audit" class="btn-nav-gold">Free Audit</a>
   </div>
@@ -552,6 +608,43 @@
           <li>Unlimited tweaks + adjustments</li>
           <li>Priority support</li>
         </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTIES -->
+<section class="party-section" id="parties">
+  <div class="section-inner">
+    <span class="section-tag party-tag">For birthdays &amp; parties</span>
+    <h2 class="section-h2 party-h2">Birthday animations that make kids <em>light up</em></h2>
+    <p class="section-sub">Custom animations made just for your kid, or for the grown-up who misses Saturday-morning cartoons. Made by a coach and teacher who spends every day around kids, and ready in 48 hours.</p>
+    <div class="party-grid">
+      <div class="party-screen" aria-label="Example birthday animation">
+        <span class="screen-label"><span class="screen-dot"></span>Preview</span>
+        <span class="balloon b1"></span><span class="balloon b2"></span><span class="balloon b3"></span><span class="balloon b4"></span><span class="balloon b5"></span>
+        <i class="confetti" style="left:5%;background:#C9A84C;animation-duration:4.2s;animation-delay:0s"></i><i class="confetti" style="left:14%;background:#E8735A;animation-duration:5.1s;animation-delay:1.2s"></i><i class="confetti" style="left:27%;background:#5FB3A8;animation-duration:3.8s;animation-delay:0.6s"></i><i class="confetti" style="left:39%;background:#F2A65A;animation-duration:4.6s;animation-delay:2.1s"></i><i class="confetti" style="left:51%;background:#E8D5A3;animation-duration:5.4s;animation-delay:0.3s"></i><i class="confetti" style="left:58%;background:#C9A84C;animation-duration:4.0s;animation-delay:1.7s"></i><i class="confetti" style="left:69%;background:#E8735A;animation-duration:4.9s;animation-delay:0.9s"></i><i class="confetti" style="left:81%;background:#5FB3A8;animation-duration:3.9s;animation-delay:2.4s"></i><i class="confetti" style="left:93%;background:#F2A65A;animation-duration:5.2s;animation-delay:1.1s"></i><i class="confetti" style="left:33%;background:#E8D5A3;animation-duration:4.4s;animation-delay:3.0s"></i><i class="confetti" style="left:74%;background:#C9A84C;animation-duration:4.7s;animation-delay:3.4s"></i>
+        <div class="party-title">
+          <span class="small">Happy birthday</span>
+          <span class="big"><span style="animation-delay:0.70s">M</span><span style="animation-delay:0.79s">a</span><span style="animation-delay:0.88s">y</span><span style="animation-delay:0.97s">a</span></span>
+          <span class="age">7</span>
+        </div>
+      </div>
+      <div>
+        <div class="party-list">
+          <div class="party-card"><div class="party-icon">🎈</div><div><h3>Animated invite</h3><p>A 15-second invite with their name, age and party details. Text it to every parent in one tap.</p></div></div>
+          <div class="party-card"><div class="party-icon">📺</div><div><h3>Party screen loop</h3><p>A looping birthday animation for the TV or projector, so the room feels like a celebration.</p></div></div>
+          <div class="party-card"><div class="party-icon">🌅</div><div><h3>Birthday morning surprise</h3><p>A personal "happy birthday" animation waiting for them the moment they wake up.</p></div></div>
+          <div class="party-card"><div class="party-icon">📼</div><div><h3>Throwback birthday</h3><p>For the older crowd: a retro, Saturday-morning-cartoon style animation that feels like a '90s VHS intro, starring the birthday grown-up.</p></div></div>
+        </div>
+        <div class="party-steps">
+          <span class="party-step"><b>1</b>Tell us about your kid</span>
+          <span class="party-step"><b>2</b>We animate it</span>
+          <span class="party-step"><b>3</b>Text it, post it, play it</span>
+        </div>
+        <div class="party-price"><span class="amt">$100</span><span class="per">per custom animation · ready in 48 hours</span></div>
+        <a href="https://tally.so/r/PROLZB" target="_blank" class="btn-gold">Order a birthday animation</a>
+        <p class="party-note">Every design is original and one of a kind: built around their favorite colors, animals, sports and themes, never copied from a TV show.</p>
       </div>
     </div>
   </div>
